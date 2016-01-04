@@ -4,21 +4,21 @@ Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne 
 ##Lista dodatków:  
 
 **Zwykłe**
-* CMR
-* Xmas Tree (Choinka)  
+* **[[CMR]]**
+* **[[Xmas Tree]]** (Choinka)  
 
 **Wymagające DLC**  
-* Rubik's cube (Kostka Rubika)
-* Snowman (Bałwan)
-* Xmas Bubbles (Bańki choinkowe)  
-  * Red (czerwona)
-  * Green (zielona)
-  * Blue (niebieska)
-  * Forest (wzór lasu)
-  * Brocade Wave ver.1 (wzór fali brokatu)
-  * Brocade Wave ver.2 (wzór fali brokatu)
-  * Growing Daisy ver.1 (wzór rosnącej stokrotki)
-  * Growing Daisy ver.2 (wzór rosnącej stokrotki)
+* **[[Rubik's cube|Rubiks cube]]** (Kostka Rubika)
+* **[[Snowman]]** (Bałwan) 
+* **[[Xmas Bubbles]]** (Bańki choinkowe)  
+  * **[[Red]]** (czerwona)
+  * **[[Green]]** (zielona)
+  * **[[Blue]]** (niebieska)
+  * **[[Forest]]** (wzór lasu)
+  * **[[Brocade Wave ver.1]]** (wzór fali brokatu)
+  * **[[Brocade Wave ver.2]]** (wzór fali brokatu)
+  * **[[Growing Daisy ver.1]]** (wzór rosnącej stokrotki)
+  * **[[Growing Daisy ver.2]]** (wzór rosnącej stokrotki)
 
 ***
 
