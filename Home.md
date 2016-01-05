@@ -11,14 +11,14 @@ Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne 
 * **[[Rubik's cube|Rubiks cube]]** (Kostka Rubika)
 * **[[Snowman]]** (Bałwan) 
 * **[[Xmas Bubbles]]** (Bańki choinkowe)  
-  * **[[Red]]** (czerwona)
-  * **[[Green]]** (zielona)
-  * **[[Blue]]** (niebieska)
-  * **[[Forest]]** (wzór lasu)
-  * **[[Brocade Wave ver.1]]** (wzór fali brokatu)
-  * **[[Brocade Wave ver.2]]** (wzór fali brokatu)
-  * **[[Growing Daisy ver.1]]** (wzór rosnącej stokrotki)
-  * **[[Growing Daisy ver.2]]** (wzór rosnącej stokrotki)
+  * **[[Red|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---red-czerwona-%C5%9Bwi%C4%85teczna-ba%C5%84ka]]** (czerwona)
+  * **[[Green|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---green-zielona-%C5%9Bwi%C4%85teczna-ba%C5%84ka]]** (zielona)
+  * **[[Blue|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---blue-niebieska-%C5%9Bwi%C4%85teczna-ba%C5%84ka]]** (niebieska)
+  * **[[Forest|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---forest-le%C5%9Bna-%C5%9Bwi%C4%85teczna-ba%C5%84ka]]** (wzór lasu)
+  * **[[Brocade Wave ver.1|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---brocade-wave-ver1-brokatowa-fala]]** (wzór fali brokatu)
+  * **[[Brocade Wave ver.2|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---brocade-wave-ver2-brokatowa-fala]]** (wzór fali brokatu)
+  * **[[Growing Daisy ver.1|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---growing-daisy-ver1-rosn%C4%85ca-stokrotka]]** (wzór rosnącej stokrotki)
+  * **[[Growing Daisy ver.2|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---growing-daisy-ver2-rosn%C4%85ca-stokrotka]]** (wzór rosnącej stokrotki)
 
 ***
 
