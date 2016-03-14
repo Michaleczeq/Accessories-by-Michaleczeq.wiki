@@ -3,7 +3,7 @@
 
 Stoisz gdzieś na parkingu i nie wiesz co robić? Nigdy więcej! Kostka Rubika jest dostępna dla wszystkich ciągników w cenie 100€ oraz od 0 poziomu co daje ci możliwość zabicia nudy w każdej wolnej chwili.  
 Wystarczy ją tylko ściągnąć i masz gwarantowaną rozrywkę zawsze i wszędzie.  
-Model ten to ruchoma zawieszka, przez co jest ona dostępna jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest ona dostępna jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 1.0 modyfikacji.  
 
 ## Informacje:  
