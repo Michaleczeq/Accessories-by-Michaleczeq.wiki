@@ -2,7 +2,7 @@
 ![xmas_ball_red](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_red.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Czerwona bańka choinkowa jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -33,7 +33,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_green](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_green.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Zielona bańka choinkowa jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -64,7 +64,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_blue](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_blue.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Niebieska bańka choinkowa jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -95,7 +95,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_forest](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_forest.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Bańka choinkowa która ukazuje leśny, zimowy klimat jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -126,7 +126,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_style1_1](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style1_1.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Żółto-fioletowa bańka na której stworzona została fala z brokatu jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -157,7 +157,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_style1_2](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style1_2.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Czerwono-zielona bańka na której stworzona została fala z brokatu jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -188,7 +188,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_style2_1](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style2_1.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Żółto-czerwona bańka na której namalowane zostały wzrastające stokrotki jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
@@ -219,7 +219,7 @@ Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób pos
 ![xmas_ball_style2_2](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style2_2.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Fioletowo-czerwona bańka na której namalowane zostały wzrastające stokrotki jest jedną z wielu które mogą się do tego przyczynić.
-Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories**.  
+Model ten to ruchoma zawieszka, przez co jest on dostępny jedynie dla osób posiadających **DLC Cabin Accessories** lub **PC Gamer DLC**.  
 >Jest on dostępny od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
