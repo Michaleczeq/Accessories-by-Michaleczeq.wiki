@@ -8,6 +8,7 @@ Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne 
 * **[[Xmas Tree]]** (Choinka)  
 
 **Wymagające DLC**  
+* **[[CB Radio]]**   
 * **[[Rubik's cube|Rubiks cube]]** (Kostka Rubika)
 * **[[Snowman]]** (Bałwan) 
 * **[[Xmas Bubbles]]** (Bańki choinkowe)  
