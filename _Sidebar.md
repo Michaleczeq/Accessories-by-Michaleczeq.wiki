@@ -13,14 +13,14 @@
     - [[Bańki choinkowe|Xmas Bubbles]] (wszystkie)
 
 ###ENG (WiP):###
-- [[Home|EN-Home]]
+- [[Home|EN Home]]
 - Accessories
   - Normal
-    - [[CMR|ENG_CMR]]
-    - [[Xmas Tree|ENG_Xmas Tree]]
+    - [[CMR|ENG CMR]]
+    - [[Xmas Tree|ENG Xmas Tree]]
   - Requiring DLC
-    - [[CB Radio|ENG_CB Radio]]   
-    - [[Rubik's cube|ENG_Rubiks cube]]
-    - [[Snowman|ENG_Snowman]]
-    - [[Xmas Bubbles|ENG_Bubbles]] (all)
+    - [[CB Radio|ENG CB Radio]]   
+    - [[Rubik's cube|ENG Rubiks cube]]
+    - [[Snowman|ENG Snowman]]
+    - [[Xmas Bubbles|ENG Bubbles]] (all)
 
