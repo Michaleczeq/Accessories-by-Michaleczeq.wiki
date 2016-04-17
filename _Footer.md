@@ -1,1 +1,1 @@
-If you notice any errors in translation, write it in [**Issues**](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/issues) tab.
+If you notice any errors in translation, write it in [**Issues**](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/issues) tab. Thanks
