@@ -1,5 +1,5 @@
 Witam na stronie wiki, na której znajdziesz informację o każdym dodatku jaki znajduje się w obecnej wersji modyfikacji. W celu zobaczenia dokładnego opisu każdego z nich, kliknij w jego nazwę.  
-Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne pytanie/problem dotyczący tej modyfikacji, napisz to na forum w temacie z tą modyfikacją, bądź jeżeli posiadasz konto na GitHubie napisz to [**tutaj**](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/issues).
+Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne pytanie/problem dotyczący tej modyfikacji, napisz to na [**Steam Workshop**](http://steamcommunity.com/sharedfiles/filedetails/discussions/651417619), lub na GitHubie w zakładce [**Issues**](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/issues).
 
 ##Lista dodatków:  
 
