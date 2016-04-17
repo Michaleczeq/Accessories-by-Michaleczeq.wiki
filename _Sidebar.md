@@ -13,7 +13,7 @@
     - [[Bańki choinkowe|Xmas Bubbles]] (wszystkie)
 
 ###ENG (WiP):###
-- [[Home|EN Home]]
+- [[Home|ENG Home]]
 - Accessories
   - Normal
     - [[CMR|ENG CMR]]
