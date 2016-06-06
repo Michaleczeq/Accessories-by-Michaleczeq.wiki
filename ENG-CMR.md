@@ -7,7 +7,6 @@
 **Name:** CMR  
 **Price:** 50 €  
 **Minimal LVL:** 0  
-**Need DLC?:** No  
 **Other Informations:** Lack
 
 ## Available in:  
