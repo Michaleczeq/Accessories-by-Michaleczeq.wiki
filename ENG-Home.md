@@ -3,12 +3,8 @@ If you have any feedback, suggestion, question/problem or found a bug, write it 
 
 ##Accessories list:  
 
-**Normal**  
-* **[[CMR|ENG CMR]]**  
-* **[[Xmas Tree|ENG Xmas Tree]]**  
-
-**Requiring DLC**  
 * **[[CB Radio|ENG CB Radio]]**   
+* **[[CMR|ENG CMR]]**  
 * **[[Rubik's cube|ENG Rubiks cube]]**  
 * **[[Snowman|ENG Snowman]]**  
 * **[[Xmas Bubbles|ENG Xmas Bubbles]]**  
@@ -20,8 +16,4 @@ If you have any feedback, suggestion, question/problem or found a bug, write it 
   * **[[Brocade Wave ver.2|-]]**  
   * **[[Growing Daisy ver.1|-]]**  
   * **[[Growing Daisy ver.2|-]]**  
-
-***
-
-If you don't have DLC, and you really want to have models that require it, buy **[DLC Cabin Accessories](http://store.steampowered.com/app/388470/)**.  
-This DLC is supported only on steam. To activate your copy of game there, follow the instructions in [**THIS**](https://support.steampowered.com/kb_article.php?ref=5414-TFBN-1352&l=english) site.
+* **[[Xmas Tree|ENG Xmas Tree]]**  
