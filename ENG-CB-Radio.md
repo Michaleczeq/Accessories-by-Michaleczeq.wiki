@@ -1,0 +1,25 @@
+# CB Radio
+![CB_Radio](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cb_radio.png)
+
+>It's available from version 3.0 of mod.  
+
+## Informations:  
+**Name:** CB Radio  
+**Price:** 1250 €  
+**Minimal LVL:** 5  
+**Other Informations:**  
+- Fits **only** into a specially prepared pins (list below)  
+- Have movable parts (microphone)
+- Works with UK interiors  
+
+## Available in:  
+| Trucks                | Slots          |
+|:--------------------- |:-------------- |
+|**DAF XF 105**         |_Dashboard Sets_|
+|**DAF XF EURO 6**      |_Dashboard Sets_|
+|**Man TGX**            |_Dashboard Sets_|
+|**Renault Magnum**     |_Dashboard Sets_|
+|**Renault Premium**    |_Dashboard Sets_|
+|**Scania R**           |_Dashboard Sets_|
+|**Scania Streamline**  |_Dashboard Sets_|
+|**Volvo FH16 2009**    |_Dashboard Sets_|
