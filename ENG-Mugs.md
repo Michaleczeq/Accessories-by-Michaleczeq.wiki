@@ -11,7 +11,7 @@
 ***
 
 # Mugs - Rhombus design
-![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
+![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_rhombus.png)
 
 >Available from version 4.0 of mod.  
 
