@@ -11,7 +11,7 @@
 ***
 
 # Mugs - Rhombus design
-![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
+![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_rhombus.png)
 
 >Dostępne od wersji 4.0 modyfikacji.  
 
@@ -23,7 +23,7 @@
 ***
 
 # Mug - Zebra design
-![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
+![cup_zebra](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cup_zebra.png)
 
 >Dostępne od wersji 4.0 modyfikacji.  
 
