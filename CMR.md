@@ -6,7 +6,7 @@ Model CMR czyli Międzynarodowy List Przewozowy dostępny jest dla większości 
 >Jest on dostępny od wersji 1.0 modyfikacji.  
 
 ## Informacje:  
-**Nazwa:** CMR
+**Nazwa:** CMR  
 **Koszt:** 50 €  
 **Minimalny poziom:** 0  
 **Inne informacje:** Brak
