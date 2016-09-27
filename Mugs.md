@@ -8,6 +8,8 @@
 **Koszt:** 80 €  
 **Minimalny poziom:** 1  
 
+***
+
 # Mugs - Rhombus design
 ![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
 
@@ -17,6 +19,8 @@
 **Nazwa:** Mug - Rhombus design  
 **Koszt:** 80 €  
 **Minimalny poziom:** 1  
+
+***
 
 # Mug - Zebra design
 ![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
