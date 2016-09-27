@@ -17,7 +17,7 @@ Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne 
   * **[[Growing Daisy ver.1|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---growing-daisy-ver1-rosn%C4%85ca-stokrotka]]** (wzór rosnącej stokrotki)
   * **[[Growing Daisy ver.2|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---growing-daisy-ver2-rosn%C4%85ca-stokrotka]]** (wzór rosnącej stokrotki)  
 * **[[Xmas Tree]]** (Choinka)  
-* **[[Cups]]** (Kubki)  
+* **[[Mugs]]** (Kubki)  
   * **[[Triangle design|]]**  
   * **[[Rhombus design|]]**  
   * **[[Zebra design|]]**  
