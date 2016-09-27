@@ -14,7 +14,7 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 
 ***
 
-# Xmas Ball - Brocade Wave (Brokatowa Fala)
+# Xmas Balls - Brocade Wave (Brokatowa Fala)
 ![xmas_ball_style1](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style1.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Żółto-fioletowe oraz Czerwono-zielone bańki na których stworzone zostały fale z brokatu są jednymi z kilku które mogą się do tego przyczynić.
@@ -28,7 +28,7 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 
 ***
 
-# Xmas Ball - Growing Daisy (Rosnąca stokrotka)
+# Xmas Balls - Growing Daisy (Rosnąca stokrotka)
 ![xmas_ball_style2](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style2.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Żółto-czerwone oraz Fioletowo-czerwone bańki na których namalowane zostały wzrastające stokrotki są jednymi z kilku które mogą się do tego przyczynić.
