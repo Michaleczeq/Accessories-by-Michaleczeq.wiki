@@ -21,7 +21,7 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 >Są one dostępne od wersji 2.0 modyfikacji.  
 
 ## Informacje:  
-**Nazwa:** Xmas Ball - Brocade Wave
+**Nazwa:** Xmas Ball - Brocade Wave  
 **Koszt:** 100 €  
 **Minimalny poziom:** 0  
 **Inne informacje:** Są to obiekty typu zawieszka  
