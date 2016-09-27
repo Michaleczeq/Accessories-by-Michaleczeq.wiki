@@ -8,12 +8,8 @@ If you have any feedback, suggestion, question/problem or found a bug, write it 
 * **[[Rubik's cube|ENG Rubiks cube]]**  
 * **[[Snowman|ENG Snowman]]**  
 * **[[Xmas Bubbles|ENG Xmas Bubbles]]**  
-  * **[[Red|-]]**  
-  * **[[Green|-]]**  
-  * **[[Blue|-]]**  
-  * **[[Forest|-]]**  
-  * **[[Brocade Wave ver.1|-]]**  
-  * **[[Brocade Wave ver.2|-]]**  
-  * **[[Growing Daisy ver.1|-]]**  
-  * **[[Growing Daisy ver.2|-]]**  
+  * **[[Colored|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-balls---colored]]**  
+  * **[[Brocade Wave|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-balls---brocade-wave]]**  
+  * **[[Growing Daisy|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-balls---growing-daisy]]**  
+  * **[[Forest|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-ball---forest]]**  
 * **[[Xmas Tree|ENG Xmas Tree]]**  
