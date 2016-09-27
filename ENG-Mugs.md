@@ -8,6 +8,8 @@
 **Price:** 80 €  
 **Minimal LVL:** 1  
 
+***
+
 # Mugs - Rhombus design
 ![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
 
@@ -17,6 +19,8 @@
 **Name:** Mug - Rhombus design  
 **Price:** 80 €  
 **Minimal LVL:** 1  
+
+***
 
 # Mug - Zebra design
 ![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
