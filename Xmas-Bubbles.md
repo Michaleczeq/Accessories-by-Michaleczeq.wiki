@@ -54,17 +54,19 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 **Minimalny poziom:** 0  
 **Inne informacje:** Jest to obiekt typu zawieszka  
 
-## Dostępny w pojazdach:  
-- **DAF XF 105** - zaczep "**_Wiszące akcesoria_**"  
-- **DAF XF EURO 6** - zaczep "**_Wiszące akcesoria_**"  
-- **Iveco Hiway** - zaczep "**_Wiszące akcesoria_**"  
-- **Iveco Stralis** - zaczep "**_Wiszące akcesoria_**"  
-- **Man TGX** - zaczep "**_Wiszące akcesoria_**"  
-- **Mercedes Actros** - zaczep "**_Wiszące akcesoria_**"  
-- **Mercedes Actros MP4** - zaczep "**_Wiszące akcesoria_**"  
-- **Renault Magnum** - zaczep "**_Wiszące akcesoria_**"  
-- **Renault Premium** - zaczep "**_Wiszące akcesoria_**"  
-- **Scania R** - zaczep "**_Wiszące akcesoria_**"  
-- **Scania Streamline** - zaczep "**_Wiszące akcesoria_**"  
-- **Volvo FH16 2009** - zaczep "**_Wiszące akcesoria_**"  
-- **Volvo FH16 2012** - zaczep "**_Wiszące akcesoria_**"  
+## Dostępne w:  
+| Ciągniki               | Slot               |
+|:-----------------------|:------------------ |
+|**DAF XF 105**          |_Wiszące akcesoria_ |
+|**DAF XF EURO 6**       |_Wiszące akcesoria_ |
+|**Iveco Hiway**         |_Wiszące akcesoria_ |
+|**Iveco Stralis**       |_Wiszące akcesoria_ |
+|**Man TGX**             |_Wiszące akcesoria_ |
+|**Mercedes Actros**     |_Wiszące akcesoria_ |
+|**Mercedes Actros MP4** |_Wiszące akcesoria_ |
+|**Renault Magnum**      |_Wiszące akcesoria_ |
+|**Renault Premium**     |_Wiszące akcesoria_ |
+|**Scania R**            |_Wiszące akcesoria_ |
+|**Scania Streamline**   |_Wiszące akcesoria_ |
+|**Volvo FH16 2009**     |_Wiszące akcesoria_ |
+|**Volvo FH16 2012**     |_Wiszące akcesoria_ |
