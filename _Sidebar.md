@@ -9,6 +9,7 @@
   - [[Choinka|Xmas Tree]]
   - [[CMR]]
   - [[Kostka Rubika|Rubiks cube]]
+  - [[Kubki|Cups]] (wszystkie)
 
 ###ENG (WiP):###
 - [[Home|ENG Home]]
@@ -19,5 +20,6 @@
   - [[Snowman|ENG Snowman]]
   - [[Xmas Bubbles|ENG Bubbles]] (all)
   - [[Xmas Tree|ENG Xmas Tree]]
+  - [[Cups|ENG Cups]] (all)
 
 
