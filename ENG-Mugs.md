@@ -23,7 +23,7 @@
 ***
 
 # Mug - Zebra design
-![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
+![cup_zebra](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cup_zebra.png)
 
 >Available from version 4.0 of mod.  
 
