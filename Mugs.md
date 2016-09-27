@@ -34,7 +34,7 @@
 
 
 ## Dostępne w pojazdach:  
-| Ciągniki             | Slot                          |
+| Ciągniki             | Sloty                         |
 |:---------------------|:----------------------------- |
 |**Wszystkie**         |_Akcesoria deski rozdzielczej_ |
 |                      |                               |
