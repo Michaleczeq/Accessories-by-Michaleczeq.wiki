@@ -11,7 +11,7 @@
   - [[Kostka Rubika|Rubiks cube]]
   - [[Kubki|Mugs]] (wszystkie)
 
-###ENG (WiP):###
+###ENG:###
 - [[Home|ENG Home]]
 - Accessories
   - [[CB Radio|ENG CB Radio]]   
