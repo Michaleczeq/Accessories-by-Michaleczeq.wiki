@@ -8,7 +8,7 @@
 **Price:** 1250 €  
 **Minimal LVL:** 5  
 **Other Informations:**  
-- Fits **only** into a specially prepared pins (list below)  
+- Fits **only** into a specially prepared pins (Dash + CB pin)  
 - Have movable parts (microphone)
 - Works with UK interiors  
 
