@@ -66,7 +66,9 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 |**Mercedes Actros MP4** |_Wiszące akcesoria_ |
 |**Renault Magnum**      |_Wiszące akcesoria_ |
 |**Renault Premium**     |_Wiszące akcesoria_ |
-|**Scania R**            |_Wiszące akcesoria_ |
+|**Scania R 2012**       |_Wiszące akcesoria_ |
 |**Scania Streamline**   |_Wiszące akcesoria_ |
+|**Scania R 2016**       |_Wiszące akcesoria_ |
+|**Scania S 2016**       |_Wiszące akcesoria_ |
 |**Volvo FH16 2009**     |_Wiszące akcesoria_ |
 |**Volvo FH16 2012**     |_Wiszące akcesoria_ |
