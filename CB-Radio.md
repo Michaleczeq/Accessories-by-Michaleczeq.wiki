@@ -10,13 +10,16 @@ _**... Mobilki, jak tam dróżka na Katowice? ...**_ Nigdy więcej niespodzianek
 **Minimalny poziom:** 5  
 **Inne informacje:** Pasuje on tylko do specjalnie przygotowanych pinezek, jest również dla wersji UK  
 
-## Dostępny w pojazdach:  
-- Wszystkich posiadających zaczep "**_Akcesoria deski rozdzielczej_**" a w nim pinezki, lecz pasuje tylko w:
-  - **DAF XF 105**
-  - **DAF XF EURO 6**
-  - **Man TGX**
-  - **Renault Magnum**
-  - **Renault Premium**
-  - **Scania R**
-  - **Scania Streamline**
-  - **Volvo FH16 2009**
+## Dostępne w:  
+Akcesorium dostępne jest we wszystkich pojazdach posiadających zaczep "**_Akcesoria deski rozdzielczej_**" a w nim pinezki, lecz pasuje tylko i wyłącznie w poszczególnych modelach:  
+
+| Ciągniki               | Sloty              |
+|:-----------------------|:------------------ |
+|**DAF XF 105**          |_Wiszące akcesoria_ |
+|**DAF XF EURO 6**       |_Wiszące akcesoria_ |
+|**Man TGX**             |_Wiszące akcesoria_ |
+|**Renault Magnum**      |_Wiszące akcesoria_ |
+|**Renault Premium**     |_Wiszące akcesoria_ |
+|**Scania R**            |_Wiszące akcesoria_ |
+|**Scania Streamline**   |_Wiszące akcesoria_ |
+|**Volvo FH16 2009**     |_Wiszące akcesoria_ |
