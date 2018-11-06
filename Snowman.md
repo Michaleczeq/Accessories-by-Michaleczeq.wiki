@@ -11,11 +11,11 @@ Model bałwana dostępny jest dla wszystkich w cenie 115€ oraz od 0 poziomu wi
 **Minimalny poziom:** 0  
 **Inne informacje:** Posiada ruchome elementy  
 
-## Dostępne w:  
-- Dostępne we wszystkich pojazdach posiadających zaczep "**_Akcesoria deski rozdzielczej_**" a w nim pinezki  
-
+## Dostępne w pojazdach:  
 | Ciągniki               | Sloty              |
 |:-----------------------|:------------------ |
+|**Wszystkie**           |_Akcesoria deski rozdzielczej_ |
+|                        |                               |
 |**Iveco Hiway**         |_Akcesoria na środkowej półce_ |
 |**Iveco Stralis**       |_Akcesoria na środkowej półce_ |
 |**Man TGX**             |_Akcesoria na środkowej półce_ |
