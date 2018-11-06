@@ -1,7 +1,7 @@
 # Mugs - Triangle design
 ![cups_triangle](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
 
->Available from version 4.0 of mod.  
+>Available from version 4.0  
 
 ## Informations:  
 **Name:** Mug - Triangle design  
@@ -13,7 +13,7 @@
 # Mugs - Rhombus design
 ![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_rhombus.png)
 
->Available from version 4.0 of mod.  
+>Available from version 4.0  
 
 ## Informations:  
 **Name:** Mug - Rhombus design  
@@ -25,7 +25,7 @@
 # Mug - Zebra design
 ![cup_zebra](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cup_zebra.png)
 
->Available from version 4.0 of mod.  
+>Available from version 4.0  
 
 ## Informations:  
 **Name:** Mug - Zebra design  
