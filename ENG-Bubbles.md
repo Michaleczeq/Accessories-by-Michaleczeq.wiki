@@ -1,5 +1,6 @@
 # Xmas Balls - Colored
 ![xmas_ball_colored](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_colored.png)
+>Available from version 2.0  
 
 ## Informations:  
 **Name:** Xmas Ball - Red/Green/Blue  
@@ -12,6 +13,7 @@
 
 # Xmas Balls - Brocade Wave
 ![xmas_ball_style1](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style1.png)
+>Available from version 2.0  
 
 ## Informations:  
 **Name:** Xmas Ball - Brocade Wave  
@@ -24,6 +26,7 @@
 
 # Xmas Balls - Growing Daisy  
 ![xmas_ball_style2](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style2.png)
+>Available from version 2.0  
 
 ## Informations:  
 **Name:** Xmas Ball - Growing Daisy  
@@ -36,6 +39,7 @@
 
 # Xmas Ball - Forest
 ![xmas_ball_forest](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_forest.png)
+>Available from version 2.0  
 
 ## Informations:  
 **Name:** Xmas Ball - Forest
@@ -56,7 +60,9 @@
 |**Mercedes Actros MP4** |_Hanging Items_ |
 |**Renault Magnum**      |_Hanging Items_ |
 |**Renault Premium**     |_Hanging Items_ |
-|**Scania R**            |_Hanging Items_ |
+|**Scania R 2012**       |_Hanging Items_ |
 |**Scania Streamline**   |_Hanging Items_ |
+|**Scania R 2016**       |_Hanging Items_ |
+|**Scania S 2016**       |_Hanging Items_ |
 |**Volvo FH16 2009**     |_Hanging Items_ |
 |**Volvo FH16 2012**     |_Hanging Items_ |
