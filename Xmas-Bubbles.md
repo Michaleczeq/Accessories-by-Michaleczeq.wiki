@@ -54,7 +54,7 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 **Minimalny poziom:** 0  
 **Inne informacje:** Jest to obiekt typu zawieszka  
 
-## Dostępne w:  
+## Dostępne w pojazdach:  
 | Ciągniki               | Sloty              |
 |:-----------------------|:------------------ |
 |**DAF XF 105**          |_Wiszące akcesoria_ |
