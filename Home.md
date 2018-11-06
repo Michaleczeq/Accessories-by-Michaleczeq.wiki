@@ -1,7 +1,7 @@
 Witam na stronie wiki, na której znajdziesz informację o każdym dodatku jaki znajduje się w obecnej wersji modyfikacji. W celu zobaczenia dokładnego opisu każdego z nich, kliknij w jego nazwę.  
 Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne pytanie/problem dotyczący tej modyfikacji, napisz to na [**Steam Workshop**](http://steamcommunity.com/sharedfiles/filedetails/discussions/651417619), lub na GitHubie w zakładce [**Issues**](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/issues).
 
-##Lista dodatków:  
+## Lista dodatków:  
 
 * **[[CB Radio]]** 
 * **[[CMR]]**
