@@ -3,7 +3,7 @@
 
 Stoisz gdzieś na parkingu i nie wiesz co robić? Nigdy więcej! Kostka Rubika jest dostępna dla wszystkich ciągników w cenie 100€ oraz od 0 poziomu co daje ci możliwość zabicia nudy w każdej wolnej chwili.  
 Wystarczy ją tylko ściągnąć i masz gwarantowaną rozrywkę zawsze i wszędzie.  
->Jest on dostępny od wersji 1.0 modyfikacji.  
+>Dostępne od wersji 1.0  
 
 ## Informacje:  
 **Nazwa:** Rubik's Cube (Kostka Rubika)  
@@ -11,17 +11,21 @@ Wystarczy ją tylko ściągnąć i masz gwarantowaną rozrywkę zawsze i wszędz
 **Minimalny poziom:** 0   
 **Inne informacje:** Jest to obiekt typu zawieszka  
 
-## Dostępny w pojazdach:  
-- **DAF XF 105** - zaczep "**_Wiszące akcesoria_**"  
-- **DAF XF EURO 6** - zaczep "**_Wiszące akcesoria_**"  
-- **Iveco Hiway** - zaczep "**_Wiszące akcesoria_**"  
-- **Iveco Stralis** - zaczep "**_Wiszące akcesoria_**"  
-- **Man TGX** - zaczep "**_Wiszące akcesoria_**"  
-- **Mercedes Actros** - zaczep "**_Wiszące akcesoria_**"  
-- **Mercedes Actros MP4** - zaczep "**_Wiszące akcesoria_**"  
-- **Renault Magnum** - zaczep "**_Wiszące akcesoria_**"  
-- **Renault Premium** - zaczep "**_Wiszące akcesoria_**"  
-- **Scania R** - zaczep "**_Wiszące akcesoria_**"  
-- **Scania Streamline** - zaczep "**_Wiszące akcesoria_**"  
-- **Volvo FH16 2009** - zaczep "**_Wiszące akcesoria_**"  
-- **Volvo FH16 2012** - zaczep "**_Wiszące akcesoria_**"  
+## Dostępne w:  
+| Ciągniki               | Sloty              |
+|:-----------------------|:------------------ |
+|**DAF XF 105**          |_Wiszące akcesoria_ |
+|**DAF XF EURO 6**       |_Wiszące akcesoria_ |
+|**Iveco Hiway**         |_Wiszące akcesoria_ |
+|**Iveco Stralis**       |_Wiszące akcesoria_ |
+|**Man TGX**             |_Wiszące akcesoria_ |
+|**Mercedes Actros**     |_Wiszące akcesoria_ |
+|**Mercedes Actros MP4** |_Wiszące akcesoria_ |
+|**Renault Magnum**      |_Wiszące akcesoria_ |
+|**Renault Premium**     |_Wiszące akcesoria_ |
+|**Scania R 2012**       |_Wiszące akcesoria_ |
+|**Scania Streamline**   |_Wiszące akcesoria_ |
+|**Scania R 2016**       |_Wiszące akcesoria_ |
+|**Scania S 2016**       |_Wiszące akcesoria_ |
+|**Volvo FH16 2009**     |_Wiszące akcesoria_ |
+|**Volvo FH16 2012**     |_Wiszące akcesoria_ |
