@@ -10,7 +10,7 @@ _**... Mobilki, jak tam dróżka na Katowice? ...**_ Nigdy więcej niespodzianek
 **Minimalny poziom:** 5  
 **Inne informacje:** Pasuje on tylko do specjalnie przygotowanych pinezek, jest również dla wersji UK  
 
-## Dostępne w:  
+## Dostępne w pojazdach:  
 Akcesorium dostępne jest we wszystkich pojazdach posiadających zaczep "**_Akcesoria deski rozdzielczej_**" a w nim pinezki, lecz pasuje tylko i wyłącznie w poszczególnych modelach:  
 
 | Ciągniki               | Sloty              |
