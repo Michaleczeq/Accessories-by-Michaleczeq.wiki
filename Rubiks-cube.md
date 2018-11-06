@@ -11,7 +11,7 @@ Wystarczy ją tylko ściągnąć i masz gwarantowaną rozrywkę zawsze i wszędz
 **Minimalny poziom:** 0   
 **Inne informacje:** Jest to obiekt typu zawieszka  
 
-## Dostępne w:  
+## Dostępne w pojazdach:  
 | Ciągniki               | Sloty              |
 |:-----------------------|:------------------ |
 |**DAF XF 105**          |_Wiszące akcesoria_ |
