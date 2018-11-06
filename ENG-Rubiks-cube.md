@@ -1,7 +1,7 @@
 # Rubik's cube
 ![Rubiks_cube](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/rubik_cube.png)
 
->It's available from version 1.0 of mod.  
+>Available from version 1.0  
 
 ## Informations:  
 **Name:** Rubik's Cube  
@@ -22,7 +22,9 @@
 |**Mercedes Actros MP4**|_Hanging Items_|
 |**Renault Magnum**     |_Hanging Items_|  
 |**Renault Premium**    |_Hanging Items_|  
-|**Scania R**           |_Hanging Items_|
+|**Scania R 2012**      |_Hanging Items_|
 |**Scania Streamline**  |_Hanging Items_|
+|**Scania R 2016**      |_Hanging Items_|
+|**Scania S 2016**      |_Hanging Items_|
 |**Volvo FH16 2009**    |_Hanging Items_|
 |**Volvo FH16 2012**    |_Hanging Items_|
