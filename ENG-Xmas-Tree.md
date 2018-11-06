@@ -1,7 +1,7 @@
 # Xmas Tree
 ![Xmas_Tree](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_tree.png)
 
->It's available from version 2.0 of mod.  
+>Available from version 2.0  
 
 ## Informations:  
 **Name:** Xmas Tree  
@@ -18,3 +18,5 @@
 |**Iveco Hiway**       |_Console Items_ |
 |**Iveco Stralis**     |_Console Items_ |
 |**Man TGX**           |_Console Items_ |
+|**Scania R 2016**     |_Console Items_ |
+|**Scania S 2016**     |_Console Items_ |
