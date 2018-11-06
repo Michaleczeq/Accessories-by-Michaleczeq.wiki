@@ -11,7 +11,7 @@ Model CMR czyli Międzynarodowy List Przewozowy dostępny jest dla większości 
 **Minimalny poziom:** 0  
 **Inne informacje:** Brak
 
-## Dostępne w:  
+## Dostępne w pojazdach:  
 | Ciągniki               | Sloty              |
 |:-----------------------|:------------------ |
 |**DAF XF 105**          |_Akcesoria na środkowej półce_ |
