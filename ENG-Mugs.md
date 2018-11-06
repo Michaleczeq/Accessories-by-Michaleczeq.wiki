@@ -40,3 +40,5 @@
 |**Iveco Hiway**       |_Console Items_ |
 |**Iveco Stralis**     |_Console Items_ |
 |**Man TGX**           |_Console Items_ |
+|**Scania R 2016**     |_Console Items_ |
+|**Scania S 2016**     |_Console Items_ |
