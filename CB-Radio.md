@@ -15,11 +15,11 @@ Akcesorium dostępne jest we wszystkich pojazdach posiadających zaczep "**_Akce
 
 | Ciągniki               | Sloty              |
 |:-----------------------|:------------------ |
-|**DAF XF 105**          |_Wiszące akcesoria_ |
-|**DAF XF EURO 6**       |_Wiszące akcesoria_ |
-|**Man TGX**             |_Wiszące akcesoria_ |
-|**Renault Magnum**      |_Wiszące akcesoria_ |
-|**Renault Premium**     |_Wiszące akcesoria_ |
-|**Scania R**            |_Wiszące akcesoria_ |
-|**Scania Streamline**   |_Wiszące akcesoria_ |
-|**Volvo FH16 2009**     |_Wiszące akcesoria_ |
+|**DAF XF 105**          |_Akcesoria deski rozdzielczej_ |
+|**DAF XF EURO 6**       |_Akcesoria deski rozdzielczej_ |
+|**Man TGX**             |_Akcesoria deski rozdzielczej_ |
+|**Renault Magnum**      |_Akcesoria deski rozdzielczej_ |
+|**Renault Premium**     |_Akcesoria deski rozdzielczej_ |
+|**Scania R**            |_Akcesoria deski rozdzielczej_ |
+|**Scania Streamline**   |_Akcesoria deski rozdzielczej_ |
+|**Volvo FH16 2009**     |_Akcesoria deski rozdzielczej_ |
