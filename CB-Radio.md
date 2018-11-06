@@ -2,7 +2,7 @@
 ![CB_Radio](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cb_radio.png)
 
 _**... Mobilki, jak tam dróżka na Katowice? ...**_ Nigdy więcej niespodzianek podczas pracy! Dzięki CB Radiu jesteś zawsze pewien co cię czeka. Zapewniam cię, że warto wydać te pieniądze i mieć spokój. Model dostępny jest dla większości ciągników w cenie 1250€ oraz od 5 poziomu.  
->Jest on dostępny od wersji 3.0 modyfikacji.  
+>Dostępny od wersji 3.0  
 
 ## Informacje:  
 **Nazwa:** CB Radio  
