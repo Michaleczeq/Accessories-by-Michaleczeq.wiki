@@ -7,7 +7,8 @@
 **Nazwa:** Wolf Head (Głowa wilka)  
 **Koszt:** 5240 €  
 **Minimalny poziom:** 2  
-**Inne informacje:** Jest to LEDowa tabliczka nad łóżko
+**Inne informacje:**
+- Jest to tablica z diodami LED, umieszczona na tylnej ścianie wewnątrz ciężarówki  
 
 ## Dostępne w pojazdach:  
 | Ciągniki               | Sloty                 |
