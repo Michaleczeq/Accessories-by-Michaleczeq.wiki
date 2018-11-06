@@ -8,6 +8,7 @@
   - [[CB Radio]]   
   - [[Choinka|Xmas Tree]]
   - [[CMR]]
+  - [[Głowa Wilka|Wolf Head]]
   - [[Kostka Rubika|Rubiks cube]]
   - [[Kubki|Mugs]] (wszystkie)
 
@@ -19,6 +20,7 @@
   - [[Mugs|ENG Mugs]] (all)
   - [[Rubik's cube|ENG Rubiks cube]]
   - [[Snowman|ENG Snowman]]
+  - [[Wolf Head|ENG Wolf Head]]
   - [[Xmas Bubbles|ENG Bubbles]] (all)
   - [[Xmas Tree|ENG Xmas Tree]]
 
