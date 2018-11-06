@@ -10,11 +10,13 @@ Ho, Hoo, Hooo. Zbliżają się święta a ty nie wiesz gdzie ukryć prezenty? Ch
 **Minimalny poziom:** 0  
 **Inne informacje:** Lampki i gwiazda świecą nocą
 
-## Dostępne w:  
+## Dostępne w pojazdach:  
 - Dostępne we wszystkich pojazdach posiadających zaczep "**_Akcesoria deski rozdzielczej_**" a w nim pinezki  
 
 | Ciągniki               | Sloty              |
 |:-----------------------|:------------------ |
+|**Wszystkie**           |_Akcesoria deski rozdzielczej_ |
+|                        |                               |
 |**Iveco Hiway**         |_Akcesoria na środkowej półce_ |
 |**Iveco Stralis**       |_Akcesoria na środkowej półce_ |
 |**Man TGX**             |_Akcesoria na środkowej półce_ |
