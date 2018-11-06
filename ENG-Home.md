@@ -7,6 +7,7 @@ If you have any feedback, suggestion, question/problem or found a bug, write it 
 * **[[CMR|ENG CMR]]**  
 * **[[Rubik's cube|ENG Rubiks cube]]**  
 * **[[Snowman|ENG Snowman]]**  
+* **[[Wolf Head|ENG Wolf Head]]**  
 * **[[Xmas Bubbles|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles]]**  
   * **[[Colored|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-balls---colored]]**  
   * **[[Brocade Wave|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-balls---brocade-wave]]**  
