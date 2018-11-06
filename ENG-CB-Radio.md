@@ -1,7 +1,7 @@
 # CB Radio
 ![CB_Radio](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cb_radio.png)
 
->It's available from version 3.0 of mod.  
+>Available from version 3.0  
 
 ## Informations:  
 **Name:** CB Radio  
@@ -13,6 +13,8 @@
 - Works with UK interiors  
 
 ## Available in:  
+Accessory is available in all vehicles with "**_Dashboard Sets_**", but fits **ONLY** in:
+
 | Trucks                | Slots          |
 |:--------------------- |:-------------- |
 |**DAF XF 105**         |_Dashboard Sets_|
