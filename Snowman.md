@@ -3,7 +3,7 @@
 
 Jest ci smutno? za oknem nie ma śniegu? Rozwiąż oba problemy za jednym zamachem. Spraw sobie kompana do jazdy.  
 Model bałwana dostępny jest dla wszystkich w cenie 115€ oraz od 0 poziomu więc zawsze będziesz miał z kim rozmawiać.   
->Jest on dostępny od wersji 1.0 modyfikacji.  
+>Dostępne od wersji 1.0  
 
 ## Informacje:  
 **Nazwa:** Snowman (Bałwan)  
