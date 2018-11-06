@@ -7,7 +7,8 @@
 **Name:** Wolf Head  
 **Price:** 5240 €  
 **Minimal LVL:** 2  
-**Other Informations:** It is a board with LED lights, placed inside truck's interior rear wall.
+**Other Informations:**
+- It is a board with LED lights, placed inside truck's interior rear wall.
 
 ## Available in:  
 | Ciągniki               | Sloty        |
