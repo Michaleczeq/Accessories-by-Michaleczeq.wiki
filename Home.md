@@ -6,15 +6,15 @@ Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne 
 * **[[CB Radio]]** 
 * **[[CMR]]**
 * **[[Kubki]]**  
-  * **[[Triangle design|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Mugs#mugs---triangle-design]]**  
-  * **[[Rhombus design|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Mugs#mugs---rhombus-design]]**  
-  * **[[Zebra design|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Mugs#mug---zebra-design]]**  
+  * **[[W kształt trójkątów|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Kubki#kubki---w-kształt-trójkątów]]**  
+  * **[[W kształt rombów|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Kubki#kubki---w-kształt-rombów]]**  
+  * **[[W czarne paski|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Kubki#kubek---w-czarne-paski]]**  
 * **[[Kostka Rubika]]**  
 * **[[Bałwan]]**  
 * **[[Głowa Wilka]]** (LED)  
 * **[[Bańki]]**  
-  * **[[Kolorowe|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-balls---kolorowe]]**
-  * **[[Brocade Wave|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-balls---brocade-wave-brokatowa-fala]]** (wzór fali brokatu)
-  * **[[Growing Daisy|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-balls---growing-daisy-rosn%C4%85ca-stokrotka]]** (wzór rosnącej stokrotki) 
-  * **[[Forest|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Xmas-Bubbles#xmas-ball---forest-le%C5%9Bna-%C5%9Bwi%C4%85teczna-ba%C5%84ka]]** (wzór lasu)
+  * **[[Kolorowe|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańki---kolorowe]]**
+  * **[[Brokatowa Fala|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańki---brokatowa-fala]]**
+  * **[[Rosnąca stokrotka|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańki---rosnąca-stokrotka]]**
+  * **[[Motyw lasu|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańka---motyw-lasu]]**
 * **[[Choinka]]**  
