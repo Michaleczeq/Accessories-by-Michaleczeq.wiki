@@ -14,7 +14,7 @@ If you have any feedback, suggestion, question/problem or found a bug, write it 
   * **[[Growing Daisy|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-balls---growing-daisy]]**  
   * **[[Forest|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Bubbles#xmas-ball---forest]]**  
 * **[[Xmas Tree|ENG Xmas Tree]]**  
-* **[[Mugs]]**  
+* **[[Mugs|ENG Mugs]]**  
   * **[[Triangle design|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Mugs#mugs---triangle-design]]**  
   * **[[Rhombus design|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Mugs#mugs---rhombus-design]]**  
   * **[[Zebra design|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/ENG-Mugs#mug---zebra-design]]**  
