@@ -1,12 +1,12 @@
 # Rubiks cube
-![Rubiks_cube](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/rubik_cube.png)
+![Kostka Rubika](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/rubik_cube.png)
 
 Stoisz gdzieś na parkingu i nie wiesz co robić? Nigdy więcej! Kostka Rubika jest dostępna dla wszystkich ciągników w cenie 100€ oraz od 0 poziomu co daje ci możliwość zabicia nudy w każdej wolnej chwili.  
 Wystarczy ją tylko ściągnąć i masz gwarantowaną rozrywkę zawsze i wszędzie.  
 >Dostępne od wersji 1.0  
 
 ## Informacje:  
-**Nazwa:** Rubik's Cube (Kostka Rubika)  
+**Nazwa:** Kostka Rubika  
 **Koszt:** 100 €  
 **Minimalny poziom:** 0   
 **Inne informacje:** Jest to obiekt typu zawieszka  
