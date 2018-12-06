@@ -28,6 +28,8 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 
 ***
 
+
+
 # Bańki - Rosnąca stokrotka
 ![xmas_ball_style2](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style2.png)
 
@@ -41,6 +43,8 @@ Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kab
 **Inne informacje:** Są to obiekty typu zawieszka  
 
 ***
+
+
 
 # Bańka - Motyw lasu
 ![xmas_ball_forest](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_forest.png)
