@@ -3,14 +3,14 @@
 ###POL:###
 - [[Home]]
 - Akcesoria
-  - [[Bałwan|Snowman]]
-  - [[Bańki choinkowe|Xmas Bubbles]] (wszystkie)
+  - [[Bałwan]]
+  - [[Bańki]] (wszystkie)
   - [[CB Radio]]   
-  - [[Choinka|Xmas Tree]]
+  - [[Choinka]]
   - [[CMR]]
-  - [[Głowa Wilka|Wolf Head]]
-  - [[Kostka Rubika|Rubiks cube]]
-  - [[Kubki|Mugs]] (wszystkie)
+  - [[Głowa Wilka]]
+  - [[Kostka Rubika]]
+  - [[Kubki]] (wszystkie)
 
 ###ENG:###
 - [[Home|ENG Home]]
