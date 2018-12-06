@@ -1,10 +1,10 @@
-# Wolf Head
-![Wolf Head](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/wolf_head.png)
+# Głowa Wilka
+![Głowa Wilka](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/wolf_head.png)
   
 >Dostępne od wersji 5.0  
 
 ## Informacje:  
-**Nazwa:** Wolf Head (Głowa wilka)  
+**Nazwa:** Głowa Wilka  
 **Koszt:** 5240 €  
 **Minimalny poziom:** 2  
 **Inne informacje:**
