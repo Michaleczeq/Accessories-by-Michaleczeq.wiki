@@ -16,5 +16,5 @@ Jeżeli masz jakieś uwagi, znalazłeś błąd, propozycję dodatku bądź inne 
   * **[[Kolorowe|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańki---kolorowe]]**
   * **[[Brokatowa Fala|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańki---brokatowa-fala]]**
   * **[[Rosnąca stokrotka|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańki---rosnąca-stokrotka]]**
-  * **[[Motyw lasu|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Bańki#bańka---motyw-lasu]]**
+  * **[[Motyw lasu|https://github.com/Michaleczeq/Accessories-by-Michaleczeq/wiki/Ba%C5%84ki#ba%C5%84ka---motyw-lasu]]**
 * **[[Choinka]]**  
