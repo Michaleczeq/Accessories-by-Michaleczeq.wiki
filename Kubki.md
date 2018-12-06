@@ -1,34 +1,34 @@
-# Mugs - Triangle design
+# Kubki - W kształt trójkątów
 ![cups_triangle](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_triangle.png)
 
 >Dostępne od wersji 4.0  
 
 ## Informacje:  
-**Nazwa:** Mug - Triangle design  
+**Nazwa:** Kubek - W kształt trójkątów  
 **Koszt:** 80 €  
 **Minimalny poziom:** 1  
 
 ***
 
-# Mugs - Rhombus design
+# Kubki - W kształt rombów
 ![cups_rhombus](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cups_rhombus.png)
 
 >Dostępne od wersji 4.0  
 
 ## Informacje:  
-**Nazwa:** Mug - Rhombus design  
+**Nazwa:** Kubek - W kształt rombów  
 **Koszt:** 80 €  
 **Minimalny poziom:** 1  
 
 ***
 
-# Mug - Zebra design
+# Kubek - W czarne paski
 ![cup_zebra](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/cup_zebra.png)
 
 >Dostępne od wersji 4.0  
 
 ## Informacje:  
-**Nazwa:** Mug - Zebra design  
+**Nazwa:** Kubek - W czarne paski  
 **Koszt:** 90 €  
 **Minimalny poziom:** 1  
 
