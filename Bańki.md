@@ -1,55 +1,55 @@
-# Xmas Balls - Kolorowe
+# Bańki - Kolorowe
 ![xmas_ball_colored](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_colored.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Kolorowe bańki choinkowe są jednymi z kilku które mogą się do tego przyczynić.
 >Dostępne od wersji 2.0  
 
 ## Informacje:  
-**Nazwa:** Xmas Ball - Red (Czerwona świąteczna bańka)  
-**Nazwa:** Xmas Ball - Green (Zielona świąteczna bańka)  
-**Nazwa:** Xmas Ball - Blue (Niebieska świąteczna bańka)  
+**Nazwa:** Bańka - Czerwona  
+**Nazwa:** Bańka - Zielona  
+**Nazwa:** Bańka - Niebieska  
 **Koszt:** 100 €  
 **Minimalny poziom:** 0  
 **Inne informacje:** Są to obiekty typu zawieszka  
 
 ***
 
-# Xmas Balls - Brocade Wave (Brokatowa Fala)
+# Bańki - Brokatowa Fala  
 ![xmas_ball_style1](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style1.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Żółto-fioletowe oraz Czerwono-zielone bańki na których stworzone zostały fale z brokatu są jednymi z kilku które mogą się do tego przyczynić.
 >Dostępne od wersji 2.0  
 
 ## Informacje:  
-**Nazwa:** Xmas Ball - Brocade Wave  
+**Nazwa:** Bańka - Brokatowa Fala  
 **Koszt:** 100 €  
 **Minimalny poziom:** 0  
 **Inne informacje:** Są to obiekty typu zawieszka  
 
 ***
 
-# Xmas Balls - Growing Daisy (Rosnąca stokrotka)
+# Bańki - Rosnąca stokrotka
 ![xmas_ball_style2](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_style2.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Żółto-czerwone oraz Fioletowo-czerwone bańki na których namalowane zostały wzrastające stokrotki są jednymi z kilku które mogą się do tego przyczynić.
 >Dostępne od wersji 2.0  
 
 ## Informacje:  
-**Nazwa:** Xmas Ball - Growing Daisy (Bańka ze wzorem rosnących stokrotek)  
+**Nazwa:** Bańka - Rosnąca stokrotka  
 **Koszt:** 100 €  
 **Minimalny poziom:** 0  
 **Inne informacje:** Są to obiekty typu zawieszka  
 
 ***
 
-# Xmas Ball - Forest (Leśna świąteczna bańka)
+# Bańka - Motyw lasu
 ![xmas_ball_forest](https://github.com/Michaleczeq/Accessories-by-Michaleczeq/blob/master/preview/accessories_pic/xmas_ball_forest.png)
 
 Kiedy święta są już blisko, przydałoby się jakoś ozdobić tą ponurą kabinę. Bańka choinkowa która ukazuje leśny, zimowy klimat jest jedną z wielu które mogą się do tego przyczynić.
 >Dostępne od wersji 2.0  
 
 ## Informacje:  
-**Nazwa:** Xmas Ball - Forest (Leśna świąteczna bańka)  
+**Nazwa:** Bańka - Motyw lasu  
 **Koszt:** 100 €  
 **Minimalny poziom:** 0  
 **Inne informacje:** Jest to obiekt typu zawieszka  
